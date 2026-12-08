@@ -14,6 +14,6 @@ Simulasi jaringan Cisco Packet Tracer yang menerapkan empat router, dua domain O
 - Sebanyak 49 ping end-device berhasil dengan `0% packet loss`.
 - Traceroute PC1 (`192.168.1.2`) ke PC5 (`192.168.5.2`) mencapai tujuan melalui R1–R2–R3–R4.
 
-Baca [laporan proyek lengkap dengan screenshot pada setiap bagian](Laporan_Proyek_Multi_Router.md). Semua gambar bukti berada di folder [`evidence/`](evidence/).
+Baca [laporan proyek lengkap dengan screenshot pada setiap bagian](Laporan-Proyek-Multi-Router.md). Semua gambar bukti berada di folder [`evidence/`](evidence/).
 
 **Catatan:** simulasi wireless ini menguji konektivitas. Access point belum menerapkan autentikasi/enkripsi wireless.
